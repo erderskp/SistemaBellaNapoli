@@ -1,0 +1,14 @@
+C:\Users\erder\Downloads\VSC#\SistemaBellaNapoli\bin\Debug\net10.0\SistemaBellaNapoli.exe
+C:\Users\erder\Downloads\VSC#\SistemaBellaNapoli\bin\Debug\net10.0\SistemaBellaNapoli.deps.json
+C:\Users\erder\Downloads\VSC#\SistemaBellaNapoli\bin\Debug\net10.0\SistemaBellaNapoli.runtimeconfig.json
+C:\Users\erder\Downloads\VSC#\SistemaBellaNapoli\bin\Debug\net10.0\SistemaBellaNapoli.dll
+C:\Users\erder\Downloads\VSC#\SistemaBellaNapoli\bin\Debug\net10.0\SistemaBellaNapoli.pdb
+C:\Users\erder\Downloads\VSC#\SistemaBellaNapoli\obj\Debug\net10.0\SistemaBellaNapoli.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\erder\Downloads\VSC#\SistemaBellaNapoli\obj\Debug\net10.0\SistemaBellaNapoli.AssemblyInfoInputs.cache
+C:\Users\erder\Downloads\VSC#\SistemaBellaNapoli\obj\Debug\net10.0\SistemaBellaNapoli.AssemblyInfo.cs
+C:\Users\erder\Downloads\VSC#\SistemaBellaNapoli\obj\Debug\net10.0\SistemaBellaNapoli.csproj.CoreCompileInputs.cache
+C:\Users\erder\Downloads\VSC#\SistemaBellaNapoli\obj\Debug\net10.0\SistemaBellaNapoli.dll
+C:\Users\erder\Downloads\VSC#\SistemaBellaNapoli\obj\Debug\net10.0\refint\SistemaBellaNapoli.dll
+C:\Users\erder\Downloads\VSC#\SistemaBellaNapoli\obj\Debug\net10.0\SistemaBellaNapoli.pdb
+C:\Users\erder\Downloads\VSC#\SistemaBellaNapoli\obj\Debug\net10.0\SistemaBellaNapoli.genruntimeconfig.cache
+C:\Users\erder\Downloads\VSC#\SistemaBellaNapoli\obj\Debug\net10.0\ref\SistemaBellaNapoli.dll
