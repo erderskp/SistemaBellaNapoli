@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SistemaBellaNapoli")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+93637921d01b5c695ff2bccf762e16aa0cc26336")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5d885bad629677a227af0b5299ae8e85ae71a998")]
 [assembly: System.Reflection.AssemblyProductAttribute("SistemaBellaNapoli")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SistemaBellaNapoli")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
